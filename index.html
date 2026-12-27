@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Política de Privacidade · VAR Simulator · Mc Dev</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#061021;color:#c3d4e2;font:1.0625rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+    header,main,footer{width:min(100% - 2.5rem,43rem);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:1.6rem 0;border-bottom:1px solid #354963;font-size:.95rem}
+    .brand{font-weight:850;font-style:italic;color:white;text-transform:uppercase;letter-spacing:.04em}
+    .brand b{color:#ceff19;font-weight:950}
+    h1,h2{color:white;line-height:1.13;letter-spacing:-.035em;text-wrap:balance}
+    h1{font-size:clamp(2rem,7vw,3.45rem);margin:2.1rem 0 1rem}
+    h2{font-size:1.4rem;margin:2rem 0 .7rem}
+    p{margin:.8rem 0}
+    strong{color:white}
+    a{color:#ceff19;text-underline-offset:.2em}
+    a:focus-visible{outline:3px solid #ffcc55;outline-offset:4px}
+    .action{display:inline-block;background:#ceff19;color:#061021;padding:.72em 1.12em;border-radius:.45rem;font-weight:750;text-decoration:none;margin:.45rem 0}
+    .action:hover{background:white}
+    footer{border-top:1px solid #354963;padding:1.4rem 0 2rem;margin-top:2rem;font-size:.95rem}
+  </style>
+</head>
+<body>
+  <header><span class="brand"><b>VAR</b> Simulator</span><strong>Mc Dev</strong></header>
+  <main>
+    <h1>Política de Privacidade</h1>
+    <p>A Mc Dev é responsável pelo VAR Simulator. Você pode jogar a campanha como visitante ou criar uma conta para levar sua carreira a outro aparelho e participar do placar global.</p>
+    <a class="action" href="exclusao.html">Solicitar exclusão da conta</a>
+
+    <h2>O que fica no aparelho</h2>
+    <p>Como visitante, seu apelido e sua carreira ficam no aparelho. Se vincular essa carreira a uma conta nova, o jogo envia esse progresso à nuvem. O aparelho também guarda a preferência de som e, se você entrar em uma conta, dados da sessão e alterações que aguardam sincronização.</p>
+
+    <h2>Quando você entra em uma conta</h2>
+    <p><strong>Usuário e senha.</strong> A Unity Authentication recebe essas informações para criar ou verificar sua conta. Uma conta nova criada com senha começa com o apelido “Árbitro”, a menos que você transfira uma carreira de visitante. Evite usar seu nome real ou e-mail no apelido.</p>
+    <p><strong>Google.</strong> Se escolher essa opção no Android, o Google envia uma credencial de identidade que o jogo repassa à Unity Authentication para entrar ou vincular a conta. Ela inclui o identificador do Google e pode incluir nome, e-mail e endereço da foto de perfil. O jogo não recebe sua senha do Google.</p>
+    <p><strong>Carreira.</strong> A Unity atribui um identificador de jogador. O Cloud Save guarda o apelido, decisões, resultados, progresso, estilos e benefícios que determinam seu saldo de moedas. O Cloud Code verifica os lances do placar com dados das tentativas, horários, respostas e confirmações para evitar pontuações indevidas.</p>
+
+    <h2>O que aparece no placar</h2>
+    <p>Depois da primeira decisão online em 3D, você já pode entrar no placar com zero pontos. A confirmação da placa publica os acertos pendentes. O Unity Leaderboards envia aos aparelhos que consultam a classificação o identificador de jogador e a pontuação das entradas retornadas. A tela mostra posição, acertos e um código de árbitro derivado desse identificador. Seu apelido e login ficam fora da tabela.</p>
+
+    <h2>Dados técnicos e segurança</h2>
+    <p>Os serviços online da Unity usam conexões criptografadas e recebem dados técnicos, como endereço IP e identificador de instalação. O serviço de placar informa que pode coletar localização aproximada e usar o identificador do jogador para análise. O jogo não pede acesso ao GPS.</p>
+    <p>A Mc Dev desativou a coleta automática de diagnósticos do motor Unity nesta versão para Android. Os serviços online continuam processando os dados necessários às funções da conta e do placar.</p>
+    <p>Consulte as políticas da <a href="https://unity.com/legal/privacy-policy">Unity</a> e do <a href="https://policies.google.com/privacy?hl=pt-BR">Google</a>. Esta versão não exibe anúncios nem oferece compras com dinheiro real.</p>
+
+    <h2>Por quanto tempo os dados ficam guardados</h2>
+    <p>O progresso de visitante fica no aparelho até a transferência para uma conta ou a remoção dos dados locais. Na nuvem, a conta, a carreira e o histórico de validação ficam guardados até a exclusão. O placar pode manter pontuações e arquivos por tempo indeterminado até que sejam removidos.</p>
+    <p>A Unity informa que guarda os dados pessoais próprios do <a href="https://docs.unity.com/en-us/cloud-code/3.2/privacy-overview" lang="en">Cloud Code</a> por até 30 dias e os de <a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">diagnóstico</a> por 90 dias, por padrão. Esses prazos não se aplicam à carreira nem ao processamento de pedidos de exclusão.</p>
+
+    <h2>Seus dados e seus direitos</h2>
+    <p>Para consultar ou corrigir dados, saber com quem foram compartilhados ou exercer outros direitos de privacidade, escreva para <a href="mailto:smartdevmc@gmail.com">smartdevmc@gmail.com</a>. A Mc Dev usa seu endereço e a mensagem para verificar a solicitação e responder. Conserva os dados de atendimento pelo tempo necessário para concluir o pedido e cumprir eventuais obrigações legais. Nunca envie senhas ou códigos de acesso.</p>
+    <p>Se você preparar um pedido de exclusão com a conta conectada, o jogo guarda uma referência no Cloud Save. O suporte confere essa referência e seu identificador de jogador. Uma nova referência substitui a anterior.</p>
+    <p>Para remover a conta e os dados associados, <a href="exclusao.html">veja como pedir a exclusão</a>. Você pode fazer isso mesmo após desinstalar o jogo.</p>
+  </main>
+  <footer>Mc Dev · VAR Simulator · <time datetime="2026-12-27">27 de dezembro de 2026</time></footer>
+</body>
+</html>
